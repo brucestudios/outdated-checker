@@ -1,30 +1,34 @@
-# Awesome Toolkit
+# outdated-checker
 
-A collection of useful utilities and scripts for daily tasks.
-
-## Features
-
-- Simple command-line todo manager (`todoman`)
-- Easy to install and use
-- Cross-platform
+A simple tool to check for outdated Python dependencies in your current environment.
 
 ## Installation
 
 ```bash
-pip install todoman
+pip install outdated-checker
 ```
 
 ## Usage
 
+Run the command:
+
 ```bash
-todoman add "Buy groceries"
-todoman list
-todoman complete 1
+outdated-checker
 ```
 
-## Contributing
+Example output:
 
-Feel free to open issues or submit pull requests.
+```
+Found 2 outdated package(s):
+  requests: 2.25.1 -> 2.28.0
+  numpy: 1.21.0 -> 1.22.0
+```
+
+If all packages are up to date:
+
+```
+All packages are up to date!
+```
 
 ## License
 
